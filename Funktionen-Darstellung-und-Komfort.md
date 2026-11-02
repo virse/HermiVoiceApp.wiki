@@ -23,6 +23,7 @@ HermiVoice passt sich deinem Stil an – vom Farbschema bis zum Avatar.
 - Konfigurierbares **Haptik-Feedback**, **TTS-Vorlesen**, **Teilen-Schleuse**, **Zwischenablage-Button**.
 
 ![Einstellungen: Darstellung und Komfort](images/settings.png)
+
 **Konfig-Backup**
 - Sichere die **komplette Konfiguration** als passphrase-verschlüsseltes JSON (**AES-256-GCM**); die Datei lässt sich auf anderen Geräten wiederherstellen.
 
