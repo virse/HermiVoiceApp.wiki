@@ -1,6 +1,8 @@
-
 # Funktionen: Darstellung & Komfort
 ![Sprachauswahl in den Einstellungen](images/lang.png)
+
+**English Version below.**
+
 HermiVoice passt sich deinem Stil an – vom Farbschema bis zum Avatar.
 
 **Zweisprachige Oberfläche**
