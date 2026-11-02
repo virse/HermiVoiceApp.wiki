@@ -1,6 +1,8 @@
-
 # Funktionen: Chat-Sessions
 ![Chat-Sessions mit Favoriten und Suche](images/sessions.png)
+
+**English Version below.**
+
 HermiVoice organisiert deine Unterhaltungen mit Hermes in mehreren Sessions – wie Chat-Ordner, nur einfacher.
 
 **Mehrere Sessions**
