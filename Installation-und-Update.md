@@ -1,5 +1,7 @@
-
 # Installation & Update
+
+**English Version below.**
+
 HermiVoice wird nicht über den Play Store ausgeliefert. Du installierst die App per **Sideload** – das ist einfach und sicher, solange du die APK von einer vertrauenswürdigen Quelle beziehst.
 
 **Voraussetzung**
