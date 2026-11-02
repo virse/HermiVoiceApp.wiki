@@ -1,5 +1,7 @@
-
 # Funktionen: Cloud-KI-Anbieter
+
+**English Version below.**
+
 Falls dein Hermes-Gateway mit einem Cloud-KI-Anbieter verbunden ist, verwaltet HermiVoice die Zugänge komfortabel für dich.
 
 **Unterstützte Anbieter**
