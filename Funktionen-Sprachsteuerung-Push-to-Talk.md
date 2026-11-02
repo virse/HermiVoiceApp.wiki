@@ -13,6 +13,7 @@ Mit HermiVoice steuerst du Hermes per Sprache – ganz ohne Tippen.
 HermiVoice übernimmt den Rest: Die Aufnahme wird offline erkannt und als Nachricht an den Hermes-Agent gesendet.
 
 ![Push-to-Talk: Live-Zustand während der Aufnahme](images/ptt_state.png)
+
 **Live-Zustandsfeedback**
 Während eines Sprachvorgangs zeigt dir die App jeden Schritt an:
 - **Bereit** – HermiVoice ist bereit aufzunehmen.
