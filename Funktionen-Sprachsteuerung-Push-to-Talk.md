@@ -1,6 +1,8 @@
-
 # Funktionen: Sprachsteuerung (Push-to-Talk)
 ![Push-to-Talk: Aufnahme läuft](images/ptt.png)
+
+**English Version below.**
+
 Mit HermiVoice steuerst du Hermes per Sprache – ganz ohne Tippen.
 
 **So bedienst du die Sprechfunktion**
