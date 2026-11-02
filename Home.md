@@ -5,6 +5,8 @@ Willkommen bei HermiVoice – deiner persönlichen Sprachsteuerung für den Herm
 
 HermiVoice is your personal voice control for the Hermes agent. It is a native Kotlin Android app that you install directly as an APK (sideload, no Play Store). It runs on Android 7.0 or newer (minSdk 24).
 
+**English Version below.**
+
 ## Seitenübersicht
 
 - [Einrichtung: App mit dem Hermes-Agent verbinden](Einrichtung-Hermes-Agent-verbinden)
