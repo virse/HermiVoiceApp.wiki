@@ -1,5 +1,6 @@
-
 # FAQ / Fehlerbehebung
+
+**English Version below.**
 
 **Die Spracherkennung reagiert nicht.** Prüfe, ob du der App die **Mikrofon-Berechtigung** erteilt hast, und ob das **Sprachmodell** für deine Sprache bereits heruntergeladen ist (siehe „[Funktionen: Offline-Spracherkennung](Funktionen-Offline-Spracherkennung)“).
 
