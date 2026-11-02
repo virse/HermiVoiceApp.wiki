@@ -1,6 +1,8 @@
-
 # Funktionen: Mehrere Hermes-Bots (Profile)
 ![Auswahl des Hermes-Bot-Profils](images/bots.png)
+
+**English Version below.**
+
 Betreibst du mehrere Hermes-Agenten mit verschiedenen Aufgaben? HermiVoice verwaltet sie als **Bots (Profile)** – jeder mit eigener Identität, eigenem API-Key und eigener Modellwahl.
 
 **Was ein Bot-Profil enthält**
