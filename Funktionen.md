@@ -1,5 +1,7 @@
-
 # Funktionen
+
+**English Version below.**
+
 Überblick über alles, was HermiVoice kann.
 
 **Sprachsteuerung (Push-to-Talk)**
