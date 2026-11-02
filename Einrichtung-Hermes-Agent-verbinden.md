@@ -1,6 +1,8 @@
-
 # Einrichtung: App mit dem Hermes-Agent verbinden
 ![Server-Einstellungen: URL und API-Key](images/settings_server.png)
+
+**English Version below.**
+
 In wenigen Minuten verbindest du HermiVoice mit deinem Hermes-Agent. Du brauchst:
 - Ein laufendes **Hermes-Gateway** mit **OpenAI-kompatibler Chat-Completions-API** (`/v1/chat/completions`).
 - Einen **API-Key** des Gateways (bzw. eigene Keys je Bot).
