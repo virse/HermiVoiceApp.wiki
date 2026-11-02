@@ -1,7 +1,7 @@
 
-# [[FAQ-Fehlerbehebung|FAQ / Fehlerbehebung]]
+# FAQ / Fehlerbehebung
 
-**Die Spracherkennung reagiert nicht.** Prüfe, ob du der App die **Mikrofon-Berechtigung** erteilt hast, und ob das **Sprachmodell** für deine Sprache bereits heruntergeladen ist (siehe „[[Funktionen-Offline-Spracherkennung|Funktionen: Offline-Spracherkennung]]“).
+**Die Spracherkennung reagiert nicht.** Prüfe, ob du der App die **Mikrofon-Berechtigung** erteilt hast, und ob das **Sprachmodell** für deine Sprache bereits heruntergeladen ist (siehe „[Funktionen: Offline-Spracherkennung](Funktionen-Offline-Spracherkennung)“).
 
 **Die erste Antwort kommt nicht an (Timeout).** Der Standardwert für die erste Antwort (First Token) beträgt **30 Sekunden**. Bei langsamen Modellen erhöhe das Zeitfenster in den Einstellungen auf bis zu 1 Minute.
 
@@ -27,7 +27,7 @@
 
 ## English
 
-**Speech recognition does not respond.** Check whether you granted the app **microphone permission**, and whether the **speech model** for your language is already downloaded (see „[[Funktionen-Offline-Spracherkennung|Features: Offline Speech Recognition]]“).
+**Speech recognition does not respond.** Check whether you granted the app **microphone permission**, and whether the **speech model** for your language is already downloaded (see „[Features: Offline Speech Recognition](Funktionen-Offline-Spracherkennung)“).
 
 **The first answer does not arrive (timeout).** The default for the first response (first token) is **30 seconds**. For slow models, increase the time window in the settings up to 1 minute.
 

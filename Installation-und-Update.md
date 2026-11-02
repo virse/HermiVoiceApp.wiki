@@ -1,5 +1,5 @@
 
-# [[Installation-und-Update|Installation & Update]]
+# Installation & Update
 HermiVoice wird nicht über den Play Store ausgeliefert. Du installierst die App per **Sideload** – das ist einfach und sicher, solange du die APK von einer vertrauenswürdigen Quelle beziehst.
 
 **Voraussetzung**
@@ -17,7 +17,7 @@ HermiVoice wird nicht über den Play Store ausgeliefert. Du installierst die App
 3. Deine Daten (Einstellungen, Keys, Verlauf) bleiben erhalten.
 
 **Tipps**
-- Erstelle vor einem Update ein **Konfig-Backup** (mit Passphrase, siehe „[[Funktionen-Darstellung-und-Komfort|Funktionen: Darstellung & Komfort]]“).
+- Erstelle vor einem Update ein **Konfig-Backup** (mit Passphrase, siehe „[Funktionen: Darstellung & Komfort](Funktionen-Darstellung-und-Komfort)“).
 - Automatische Updates gibt es nicht – lade neue Versionen immer von deiner vertrauenswürdigen Quelle.
 ## English
 
@@ -38,6 +38,6 @@ HermiVoice is not distributed through the Play Store. You install the app via **
 3. Your data (settings, keys, history) is kept.
 
 **Tips**
-- Before an update, create a **config backup** (with a passphrase, see „[[Funktionen-Darstellung-und-Komfort|Features: Appearance & Comfort]]“).
+- Before an update, create a **config backup** (with a passphrase, see „[Features: Appearance & Comfort](Funktionen-Darstellung-und-Komfort)“).
 - There are no automatic updates – always download new versions from your trusted source.
 

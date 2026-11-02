@@ -1,10 +1,10 @@
 
-# [[Einrichtung-Hermes-Agent-verbinden|Einrichtung: App mit dem Hermes-Agent verbinden]]
+# Einrichtung: App mit dem Hermes-Agent verbinden
 ![Server-Einstellungen: URL und API-Key](images/settings_server.png)
 In wenigen Minuten verbindest du HermiVoice mit deinem Hermes-Agent. Du brauchst:
 - Ein laufendes **Hermes-Gateway** mit **OpenAI-kompatibler Chat-Completions-API** (`/v1/chat/completions`).
 - Einen **API-Key** des Gateways (bzw. eigene Keys je Bot).
-- Die installierte HermiVoice-App (siehe „[[Installation-und-Update|Installation & Update]]“).
+- Die installierte HermiVoice-App (siehe „[Installation & Update](Installation-und-Update)“).
 
 **Wichtig zur Verbindung: HTTP, HTTPS und Reverse-Proxy**
 - Das Gateway selbst spricht **HTTP im Klartext** – es unterstützt kein HTTPS.
@@ -28,13 +28,13 @@ Ersetze `<DEINE-DOMAIN>` durch deine Domain (oder die IP-Adresse deines Servers)
 **Tipps**
 - Ohne Reverse-Proxy: Direkt im lokalen Netz lautet die URL zum Beispiel `http://192.168.1.50:8080/v1/chat/completions` (IP und Port deines Geräts).
 - Die App zeigt eine **Warnung (Toast)**, sobald du eine `http://`-Adresse eingibst, die **außerhalb deines lokalen Netzes** liegt – etwa eine öffentliche IP oder eine Domain ohne HTTPS.
-- Mehrere Bots: Trage je Bot einen eigenen **API-Key** und eine eigene **Modellwahl** ein, siehe „[[Funktionen-Mehrere-Hermes-Bots-Profile|Funktionen: Mehrere Hermes-Bots (Profile)]]“.
+- Mehrere Bots: Trage je Bot einen eigenen **API-Key** und eine eigene **Modellwahl** ein, siehe „[Funktionen: Mehrere Hermes-Bots (Profile)](Funktionen-Mehrere-Hermes-Bots-Profile)“.
 ## English
 
 In a few minutes you connect HermiVoice to your Hermes agent. You need:
 - A running **Hermes gateway** with **OpenAI-compatible chat completions API** (`/v1/chat/completions`).
 - An **API key** of the gateway (or own keys per bot).
-- The installed HermiVoice app (see „[[Installation-und-Update|Installation & Update]]“).
+- The installed HermiVoice app (see „[Installation & Update](Installation-und-Update)“).
 
 **Important about the connection: HTTP, HTTPS, and the reverse proxy**
 - The gateway itself speaks **plain HTTP** – it does not support HTTPS.
@@ -58,5 +58,5 @@ Replace `<YOUR-DOMAIN>` with your domain (or your server's IP address) and `<bot
 **Tips**
 - Without a reverse proxy: Directly in the local network, the URL looks like `http://192.168.1.50:8080/v1/chat/completions`, for example (your device's IP and port).
 - The app shows a **warning (toast)** as soon as you enter an `http://` address **outside your local network** – for example a public IP or a domain without HTTPS.
-- Multiple bots: Enter an **API key** and a **model choice** per bot, see „[[Funktionen-Mehrere-Hermes-Bots-Profile|Features: Multiple Hermes Bots (Profiles)]]“.
+- Multiple bots: Enter an **API key** and a **model choice** per bot, see „[Features: Multiple Hermes Bots (Profiles)](Funktionen-Mehrere-Hermes-Bots-Profile)“.
 

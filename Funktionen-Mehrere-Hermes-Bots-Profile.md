@@ -1,5 +1,5 @@
 
-# [[Funktionen-Mehrere-Hermes-Bots-Profile|Funktionen: Mehrere Hermes-Bots (Profile)]]
+# Funktionen: Mehrere Hermes-Bots (Profile)
 ![Auswahl des Hermes-Bot-Profils](images/bots.png)
 Betreibst du mehrere Hermes-Agenten mit verschiedenen Aufgaben? HermiVoice verwaltet sie als **Bots (Profile)** – jeder mit eigener Identität, eigenem API-Key und eigener Modellwahl.
 
@@ -20,7 +20,7 @@ Dabei ist `<botname>` der Name des Bot-Profils in deinem Gateway.
 - Der aktive Bot wird **persistent gespeichert** – die App startet wieder mit dem zuletzt gewählten Profil.
 
 **Einrichtung**
-Trage in den Einstellungen für jeden Bot Server-URL, API-Key und gewünschtes Modell ein. Wie das im Detail geht, steht auf der Seite „[[Einrichtung-Hermes-Agent-verbinden|Einrichtung: App mit dem Hermes-Agent verbinden]]“.
+Trage in den Einstellungen für jeden Bot Server-URL, API-Key und gewünschtes Modell ein. Wie das im Detail geht, steht auf der Seite „[Einrichtung: App mit dem Hermes-Agent verbinden](Einrichtung-Hermes-Agent-verbinden)“.
 ## English
 
 Do you run multiple Hermes agents with different tasks? HermiVoice manages them as **bots (profiles)** – each with its own identity, its own API key, and its own model choice.
@@ -42,5 +42,5 @@ Here, `<botname>` is the name of the bot profile in your gateway.
 - The active bot is **stored persistently** – the app starts with the profile you selected last.
 
 **Setup**
-In the settings, enter server URL, API key, and the desired model for each bot. For details, see „[[Einrichtung-Hermes-Agent-verbinden|Setup: Connecting the App to the Hermes Agent]]“.
+In the settings, enter server URL, API key, and the desired model for each bot. For details, see „[Setup: Connecting the App to the Hermes Agent](Einrichtung-Hermes-Agent-verbinden)“.
 

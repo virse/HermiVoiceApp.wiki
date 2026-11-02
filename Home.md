@@ -15,7 +15,33 @@ Highlights:
 - **Mehrere Chat-Sessions**, Favoriten, durchsuchbare Historie, Markdown-Export.
 - **Mehrere Hermes-Bots** und **Cloud-KI-Anbieter** (OpenRouter, OpenAI, Groq, Mistral, DeepSeek) mit eigenem API-Key, zweisprachige Oberfläche (DE/EN), verschlüsselte API-Keys.
 
-In wenigen Minuten verbunden: Siehe „[[Einrichtung-Hermes-Agent-verbinden|Einrichtung: App mit dem Hermes-Agent verbinden]]“.
+In wenigen Minuten verbunden: Siehe „[Einrichtung: App mit dem Hermes-Agent verbinden](Einrichtung-Hermes-Agent-verbinden)“.
+## Seitenübersicht
+
+- [Einrichtung: App mit dem Hermes-Agent verbinden](Einrichtung-Hermes-Agent-verbinden)
+- [Installation & Update](Installation-und-Update)
+- [Funktionen](Funktionen)
+  - [Funktionen: Sprachsteuerung (Push-to-Talk)](Funktionen-Sprachsteuerung-Push-to-Talk)
+  - [Funktionen: Offline-Spracherkennung](Funktionen-Offline-Spracherkennung)
+  - [Funktionen: Chat-Sessions](Funktionen-Chat-Sessions)
+  - [Funktionen: Cloud-KI-Anbieter](Funktionen-Cloud-KI-Anbieter)
+  - [Funktionen: Mehrere Hermes-Bots (Profile)](Funktionen-Mehrere-Hermes-Bots-Profile)
+  - [Funktionen: Darstellung & Komfort](Funktionen-Darstellung-und-Komfort)
+- [FAQ / Fehlerbehebung](FAQ-Fehlerbehebung)
+
+## Page Index
+
+- [Setup: Connecting the App to the Hermes Agent](Einrichtung-Hermes-Agent-verbinden)
+- [Installation & Update](Installation-und-Update)
+- [Features](Funktionen)
+  - [Features: Voice Control (Push-to-Talk)](Funktionen-Sprachsteuerung-Push-to-Talk)
+  - [Features: Offline Speech Recognition](Funktionen-Offline-Spracherkennung)
+  - [Features: Chat Sessions](Funktionen-Chat-Sessions)
+  - [Features: Cloud AI Providers](Funktionen-Cloud-KI-Anbieter)
+  - [Features: Multiple Hermes Bots (Profiles)](Funktionen-Mehrere-Hermes-Bots-Profile)
+  - [Features: Appearance & Comfort](Funktionen-Darstellung-und-Komfort)
+- [FAQ / Troubleshooting](FAQ-Fehlerbehebung)
+
 ## English
 
 HermiVoice is your personal voice control for the Hermes agent. It is a native Kotlin Android app that you install directly as an APK (sideload, no Play Store). It runs on Android 7.0 or newer (minSdk 24).
@@ -32,5 +58,5 @@ Highlights:
 - **Multiple chat sessions**, favorites, searchable history, Markdown export.
 - **Multiple Hermes bots** and **cloud AI providers** (OpenRouter, OpenAI, Groq, Mistral, DeepSeek) with their own API key, bilingual interface (DE/EN), encrypted API keys.
 
-Connected in a few minutes: See „[[Einrichtung-Hermes-Agent-verbinden|Setup: Connecting the App to the Hermes Agent]]“.
+Connected in a few minutes: See „[Setup: Connecting the App to the Hermes Agent](Einrichtung-Hermes-Agent-verbinden)“.
 

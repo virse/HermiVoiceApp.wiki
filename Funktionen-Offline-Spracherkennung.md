@@ -1,5 +1,5 @@
 
-# [[Funktionen-Offline-Spracherkennung|Funktionen: Offline-Spracherkennung]]
+# Funktionen: Offline-Spracherkennung
 ![Sprachmodell-Verwaltung mit Download](images/speech_model.png)
 Deine Sprache wird vollständig auf deinem Gerät erkannt – ohne Internetverbindung und ohne Cloud. Das schützt deine Privatsphäre: Deine Audioaufnahmen verlassen das Gerät nie.
 
