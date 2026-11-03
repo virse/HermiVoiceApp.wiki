@@ -1,5 +1,5 @@
 # Funktionen: Sprachsteuerung (Push-to-Talk)
-![Push-to-Talk: Aufnahme läuft](images/ptt.png)
+<div align="center"><img src="images/ptt.png" alt="Push-to-Talk: Aufnahme läuft" width="300"></div>
 
 **English Version below.**
 
@@ -12,7 +12,7 @@ Mit HermiVoice steuerst du Hermes per Sprache – ganz ohne Tippen.
 
 HermiVoice übernimmt den Rest: Die Aufnahme wird offline erkannt und als Nachricht an den Hermes-Agent gesendet.
 
-![Push-to-Talk: Live-Zustand während der Aufnahme](images/ptt_state.png)
+<div align="center"><img src="images/ptt_state.png" alt="Push-to-Talk: Live-Zustand während der Aufnahme" width="300"></div>
 
 **Live-Zustandsfeedback**
 Während eines Sprachvorgangs zeigt dir die App jeden Schritt an:

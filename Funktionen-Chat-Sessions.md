@@ -1,5 +1,5 @@
 # Funktionen: Chat-Sessions
-![Chat-Sessions mit Favoriten und Suche](images/sessions.png)
+<div align="center"><img src="images/sessions.png" alt="Chat-Sessions mit Favoriten und Suche" width="300"></div>
 
 **English Version below.**
 

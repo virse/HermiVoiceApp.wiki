@@ -1,5 +1,5 @@
 # Einrichtung: App mit dem Hermes-Agent verbinden
-![Server-Einstellungen: URL und API-Key](images/settings_server.png)
+<div align="center"><img src="images/settings_server.png" alt="Server-Einstellungen: URL und API-Key" width="300"></div>
 
 **English Version below.**
 

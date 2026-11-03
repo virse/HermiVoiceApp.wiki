@@ -1,5 +1,5 @@
 # Funktionen: Mehrere Hermes-Bots (Profile)
-![Auswahl des Hermes-Bot-Profils](images/bots.png)
+<div align="center"><img src="images/bots.png" alt="Auswahl des Hermes-Bot-Profils" width="300"></div>
 
 **English Version below.**
 

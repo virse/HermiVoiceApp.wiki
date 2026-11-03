@@ -1,5 +1,5 @@
 # HermiVoice
-![HermiVoice Hauptbildschirm mit Chat](images/home_main.png)
+<div align="center"><img src="images/home_main.png" alt="HermiVoice Hauptbildschirm mit Chat" width="300"></div>
 
 Willkommen bei HermiVoice – deiner persönlichen Sprachsteuerung für den Hermes-Agent. HermiVoice ist eine Android-App in nativem Kotlin, die du direkt als APK installierst (Sideload, ohne Play Store). Sie läuft auf Android 7.0 oder neuer (minSdk 24). Du kommunizierst mit Hermes per **Sprache** (Push-to-Talk) – oder ganz klassisch per **Tastatur**.
 

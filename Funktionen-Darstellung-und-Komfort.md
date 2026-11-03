@@ -1,5 +1,5 @@
 # Funktionen: Darstellung & Komfort
-![Sprachauswahl in den Einstellungen](images/lang.png)
+<div align="center"><img src="images/lang.png" alt="Sprachauswahl in den Einstellungen" width="300"></div>
 
 **English Version below.**
 
@@ -22,7 +22,7 @@ HermiVoice passt sich deinem Stil an – vom Farbschema bis zum Avatar.
 - **Benachrichtigung** bei fertiger Antwort (nur im Hintergrund, mit Ton und Textvorschau).
 - Konfigurierbares **Haptik-Feedback**, **TTS-Vorlesen**, **Teilen-Schleuse**, **Zwischenablage-Button**.
 
-![Einstellungen: Darstellung und Komfort](images/settings.png)
+<div align="center"><img src="images/settings.png" alt="Einstellungen: Darstellung und Komfort" width="300"></div>
 
 **Konfig-Backup**
 - Sichere die **komplette Konfiguration** als passphrase-verschlüsseltes JSON (**AES-256-GCM**); die Datei lässt sich auf anderen Geräten wiederherstellen.

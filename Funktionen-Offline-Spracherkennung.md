@@ -1,5 +1,5 @@
 # Funktionen: Offline-Spracherkennung
-![Sprachmodell-Verwaltung mit Download](images/speech_model.png)
+<div align="center"><img src="images/speech_model.png" alt="Sprachmodell-Verwaltung mit Download" width="300"></div>
 
 **English Version below.**
 
